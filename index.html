@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1>Assignment - 12 Tasks Combined</h1>
+
+   
+    <section class="card">
+        <h2>1. Sign Up Form</h2>
+
+        <form id="signupForm">
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone">
+            </div>
+
+            <button type="submit">Create Account</button>
+        </form>
+
+        <div id="result" class="result-box">
+            <h3>Submitted Information:</h3>
+            <p><strong>Name:</strong> <span id="showName">-</span></p>
+            <p><strong>Email:</strong> <span id="showEmail">-</span></p>
+            <p><strong>Password:</strong> <span id="showPassword">••••••••</span></p>
+            <p><strong>Phone:</strong> <span id="showPhone">-</span></p>
+        </div>
+    </section>
+
+
+    
+    <section class="card">
+        <h2>2. Product Description (Read More)</h2>
+
+        <div class="short-description">
+            Premium wireless noise-cancelling headphones with excellent sound quality
+            and long battery life...
+        </div>
+
+        <div class="full-description">
+            <strong>Key Features:</strong>
+            <ul>
+                <li>Active Noise Cancellation (ANC)</li>
+                <li>Up to 35 hours battery life</li>
+                <li>40mm dynamic drivers</li>
+                <li>Multipoint connection (2 devices)</li>
+                <li>Built-in microphone for calls</li>
+                <li>Quick Attention Mode</li>
+                <li>DSEE Extreme audio upscaling</li>
+            </ul>
+            <p>Weight: 254g • Frequency Response: 4Hz–40,000Hz</p>
+        </div>
+
+        <button class="read-more-btn">Read more</button>
+    </section>
+
+
+  
+    <section class="card">
+        <h2>3. Student Management</h2>
+
+        <form id="studentForm">
+            <input type="hidden" id="editIndex">
+
+            <div class="form-group">
+                <label for="sname">Student Name</label>
+                <input type="text" id="sname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="sroll">Roll Number</label>
+                <input type="text" id="sroll" required>
+            </div>
+
+            <div class="form-group">
+                <label for="sgrade">Grade</label>
+                <select id="sgrade" required>
+                    <option value="">Select Grade</option>
+                    <option>A+</option>
+                    <option>A</option>
+                    <option>B+</option>
+                    <option>B</option>
+                    <option>C</option>
+                    <option>D</option>
+                </select>
+            </div>
+
+            <button type="submit">Save Student</button>
+        </form>
+
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No</th>
+                    <th>Grade</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="studentBody"></tbody>
+        </table>
+    </section>
+
+</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
